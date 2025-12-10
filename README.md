@@ -21,9 +21,9 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jp-beltran&hide_progress=true)
 
 ## Sobre mim: 
-- Curso ADS 💻
+- Formado ADS 💻
 
-- 5 semestre 📀
+- Dev JR. 📀
 
 - 20 anos ⏳
 
