@@ -25,7 +25,7 @@
 
 - Dev JR. 📀
 
-- 20 anos ⏳
+- 21 anos ⏳
 
 - Brasília 🏴󠁢󠁲󠁤󠁦󠁿
 
