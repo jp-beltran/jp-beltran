@@ -5,7 +5,6 @@
 [![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198275103352)
 
 
-![jp-beltran GitHub stats](https://github-readme-stats.vercel.app/api?username=jp-beltran&show_icons=true&theme=dracula)
 [![jp-beltrans GitHub stats](https://github-stats-extended.vercel.app/api?username=jp-beltran&theme=dracula)]
 
 
