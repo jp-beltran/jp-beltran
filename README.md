@@ -6,6 +6,8 @@
 
 
 ![jp-beltran GitHub stats](https://github-readme-stats.vercel.app/api?username=jp-beltran&show_icons=true&theme=dracula)
+[![jp-beltrans GitHub stats](https://github-stats-extended.vercel.app/api?username=jp-beltran&theme=dracula)]
+
 
 
 ## Tecnologias que eu utilizo: 
