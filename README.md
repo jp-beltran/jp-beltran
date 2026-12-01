@@ -1,11 +1,11 @@
 ### Olá, eu sou 🧠 João Pedro Beltran 🧠
 
 [![Insta](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jp_beltran._/)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joão-pedro-beltran-712838241/)
+[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joão-pedro-beltran/)
 [![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198275103352)
 
 
-[![jp-beltrans GitHub stats](https://github-stats-extended.vercel.app/api?username=jp-beltran&theme=dracula)]
+![jp-beltrans GitHub stats](https://github-stats-extended.vercel.app/api?username=jp-beltran&theme=dracula)
 
 
 
